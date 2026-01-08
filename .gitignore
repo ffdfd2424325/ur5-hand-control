@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ROS
+devel/
+build/
+install/
+.catkin_workspace
+.rosinstall
+.rosinstall.bak
+
+# ROS logs
+*.log
+
+# ROS bag files
+*.bag
+*.bag.active
+
+# Gazebo
+.gazebo/
+*.gazebo
+
+# Compiled files
+*.o
+*.a
+*.la
+*.lo
+*.slo
+*.obj
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# Video files (optional - uncomment if you don't want to track videos)
+# *.mp4
+# *.avi
+# *.mov
+
+# Documentation builds
+docs/_build/
+docs/.doctrees/
+
+# IDE
+*.sublime-project
+*.sublime-workspace

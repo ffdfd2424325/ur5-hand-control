@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- Запуск узла управления рукой -->
+    <node name="hand_control" pkg="ur5_hand_control" type="main.py" 
+          output="screen" respawn="true">
+        <param name="smoothing_factor" value="0.3"/>
+        <param name="camera_index" value="0"/>
+    </node>
+</launch> 

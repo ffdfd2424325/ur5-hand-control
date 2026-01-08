@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- Запуск Gazebo -->
+    <include file="$(find gazebo_ros)/launch/empty_world.launch">
+        <arg name="world_name" value="$(find ur5_gazebo)/worlds/ur5.world"/>
+        <arg name="paused" value="false"/>
+        <arg name="use_sim_time" value="true"/>
+        <arg name="gui" value="true"/>
+        <arg name="headless" value="false"/>
+        <arg name="debug" value="false"/>
+    </include>
+
+    <!-- Загрузка модели UR5 -->
+    <param name="robot_description" command="$(find xacro)/xacro --inorder '$(find ur5_description)/urdf/ur5.urdf.xacro'" />
+
+    <!-- Запуск робота -->
+    <node name="spawn_ur5" pkg="gazebo_ros" type="spawn_model" 
+          args="-param robot_description -urdf -model ur5" 
+          respawn="false" output="screen" />
+
+    <!-- Запуск контроллера -->
+    <include file="$(find ur5_gazebo)/launch/ur5_controllers.launch"/>
+</launch> 

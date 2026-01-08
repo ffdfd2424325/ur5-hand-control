@@ -1,0 +1,15 @@
+opencv-python>=4.5.1
+numpy>=1.19.2
+rospkg>=1.4.0
+catkin_pkg>=0.4.0
+pytest>=6.0.0
+matplotlib>=3.3.0
+scipy>=1.5.0
+moveit-python>=0.4.0
+rospy>=1.15.9
+tf>=1.13.0
+sensor_msgs>=1.13.0
+geometry_msgs>=1.13.0
+cv-bridge>=1.15.0
+pyrealsense2>=2.50.0
+mediapipe>=0.8.9 
